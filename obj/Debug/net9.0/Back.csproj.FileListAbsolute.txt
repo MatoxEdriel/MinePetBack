@@ -1,0 +1,14 @@
+/Users/ingcampoverde/Documents/MinePet_Back/Back/bin/Debug/net9.0/Back.deps.json
+/Users/ingcampoverde/Documents/MinePet_Back/Back/bin/Debug/net9.0/Back.runtimeconfig.json
+/Users/ingcampoverde/Documents/MinePet_Back/Back/bin/Debug/net9.0/Back.dll
+/Users/ingcampoverde/Documents/MinePet_Back/Back/bin/Debug/net9.0/Back.pdb
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.csproj.AssemblyReference.cache
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.AssemblyInfoInputs.cache
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.AssemblyInfo.cs
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.csproj.CoreCompileInputs.cache
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.dll
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/refint/Back.dll
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.pdb
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/Back.genruntimeconfig.cache
+/Users/ingcampoverde/Documents/MinePet_Back/Back/obj/Debug/net9.0/ref/Back.dll
